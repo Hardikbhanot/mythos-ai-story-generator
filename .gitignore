@@ -1,0 +1,15 @@
+# Python / Backend
+/backend/venv
+/backend/.env
+/backend/__pycache__/
+*.pyc
+
+# Node / Frontend
+/mythology-ui/node_modules
+/mythology-ui/.env*
+/mythology-ui/dist
+.npm
+npm-debug.log*
+
+# macOS
+.DS_Store
